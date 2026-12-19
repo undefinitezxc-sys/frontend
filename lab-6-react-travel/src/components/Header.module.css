@@ -1,0 +1,113 @@
+.header {
+  position: relative;
+  z-index: 1;
+  border-bottom: 1px solid #e6e6de;
+  background: #fbfaf6;
+}
+
+.inner {
+  display: flex;
+  width: min(1200px, calc(100% - 64px));
+  min-height: 82px;
+  align-items: center;
+  justify-content: space-between;
+  gap: 32px;
+  margin: 0 auto;
+}
+
+.logo {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  color: #1b3e34;
+  font-family: 'Manrope', sans-serif;
+  font-size: 1.3rem;
+  font-weight: 800;
+  letter-spacing: -.07em;
+  text-decoration: none;
+}
+
+.logoMark {
+  display: grid;
+  width: 29px;
+  height: 29px;
+  place-items: center;
+  border-radius: 50%;
+  background: #d19c6e;
+  color: #fff;
+  font-size: .9rem;
+  letter-spacing: 0;
+}
+
+.navigation {
+  display: flex;
+  align-items: center;
+  gap: clamp(20px, 3vw, 42px);
+}
+
+.link,
+.activeLink {
+  color: #727a72;
+  font-size: .84rem;
+  text-decoration: none;
+  transition: color .18s ease;
+}
+
+.link:hover,
+.activeLink {
+  color: #244c3e;
+}
+
+.activeLink {
+  font-weight: 700;
+}
+
+.contactLink {
+  display: inline-flex;
+  align-items: center;
+  gap: 13px;
+  padding: 12px 17px;
+  border-radius: 999px;
+  background: #244c3e;
+  color: #fff;
+  font-size: .79rem;
+  font-weight: 600;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.contactLink span {
+  color: #e1b68e;
+}
+
+@media (max-width: 700px) {
+  .inner {
+    width: min(100% - 36px, 560px);
+    min-height: 74px;
+    flex-wrap: wrap;
+    gap: 14px 20px;
+    padding: 14px 0;
+  }
+
+  .navigation {
+    order: 3;
+    width: 100%;
+    justify-content: space-between;
+    gap: 12px;
+  }
+
+  .contactLink {
+    padding: 10px 13px;
+  }
+}
+
+@media (max-width: 390px) {
+  .inner {
+    width: calc(100% - 28px);
+  }
+
+  .link,
+  .activeLink {
+    font-size: .77rem;
+  }
+}
