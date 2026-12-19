@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 700" role="img" aria-label="Альпийское озеро у снежных гор">
+  <defs><linearGradient id="lake-sky" x2="0" y2="1"><stop stop-color="#c6dcd9"/><stop offset="1" stop-color="#f0ddbd"/></linearGradient><linearGradient id="water" x2="0" y2="1"><stop stop-color="#88aaa4"/><stop offset="1" stop-color="#365d5a"/></linearGradient></defs>
+  <rect width="900" height="700" fill="url(#lake-sky)"/>
+  <circle cx="710" cy="150" r="48" fill="#f1d6a6" opacity=".85"/>
+  <path d="M0 423 168 219l123 153 181-264 182 280 112-140 134 183v169H0Z" fill="#7d9793"/>
+  <path d="m291 372 181-264 119 182-66-25-59 27-49-47-48 67-38-8Z" fill="#f0f0e3"/>
+  <path d="M0 445q179-67 350 5t275 0 275-3v253H0Z" fill="url(#water)"/>
+  <path d="M0 462 168 298l123 74 181-264 182 280 112-140 134 183v81q-170-50-347 3t-353-2-200 3Z" fill="#54766c" opacity=".48"/>
+  <g fill="none" stroke="#c4d5c5" stroke-linecap="round" opacity=".7"><path d="M95 525q100-18 181 3" stroke-width="5"/><path d="M475 564q134-20 247 4" stroke-width="4"/><path d="M189 620q88-14 153 2" stroke-width="4"/><path d="M605 651q80-12 142 2" stroke-width="5"/></g>
+  <path d="M0 438q79-47 151 2l73-38 92 48 88-50 107 47 67-37 100 51 91-44 131 47v72H0Z" fill="#315347"/>
+</svg>
