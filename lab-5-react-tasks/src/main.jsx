@@ -58,7 +58,7 @@ function Task({ task, onToggle, onDelete, onEdit }) {
       {isEditing ? (
         <form onSubmit={saveTitle}>
           <input value={title} onChange={(event) => setTitle(event.target.value)} aria-label="Новое название задачи" />
-          <button type="submit">Софранить</button>
+          <button type="submit">Сохранить</button>
         </form>
       ) : (
         <span>{task.title}</span>
