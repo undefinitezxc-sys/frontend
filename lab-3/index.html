@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Лабораторная работа 3</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <h1>Участники маршрута</h1>
+    <form id="participant-form" novalidate>
+      <label>Имя<input type="text" name="name" required /></label>
+      <label>Email<input type="email" name="email" required /></label>
+      <label>Телефон<input type="tel" name="phone" required /></label>
+      <label>Город<input type="text" name="city" required /></label>
+      <button type="submit">Добавить</button>
+      <p id="form-message" role="alert"></p>
+    </form>
+    <table>
+      <thead><tr><th>Имя</th><th>Email</th><th>Телефон</th><th>Город</th><th>Действие</th></tr></thead>
+      <tbody id="participant-table"></tbody>
+    </table>
+    <h2>Слайдер маршрутов</h2>
+    <div class="slider-controls">
+      <button id="prev-slide" type="button" aria-label="Назад">‹</button>
+      <button id="next-slide" type="button" aria-label="Вперёд">›</button>
+    </div>
+    <div class="slider">
+      <div class="slides" id="slides">
+        <article class="slide slide--forest"><span class="slide__number">01</span></article>
+        <article class="slide slide--water"><span class="slide__number">02</span></article>
+        <article class="slide slide--mountain"><span class="slide__number">03</span></article>
+        <article class="slide slide--sunset"><span class="slide__number">04</span></article>
+      </div>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
