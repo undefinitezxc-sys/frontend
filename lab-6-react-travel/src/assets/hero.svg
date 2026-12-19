@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-label="Горная долина на закате">
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#c9d8d0"/><stop offset=".64" stop-color="#f1d6ad"/><stop offset="1" stop-color="#d4aa82"/></linearGradient>
+    <linearGradient id="ridge" x2="0" y2="1"><stop stop-color="#7c9183"/><stop offset="1" stop-color="#435f51"/></linearGradient>
+    <linearGradient id="path" x2="0" y2="1"><stop stop-color="#d6b58f"/><stop offset="1" stop-color="#b78258"/></linearGradient>
+  </defs>
+  <rect width="1200" height="900" fill="url(#sky)"/>
+  <circle cx="864" cy="230" r="82" fill="#f1d3a5" opacity=".88"/>
+  <path d="M0 535 176 330l104 111 211-272 209 278 149-164 351 294v323H0Z" fill="#a3b0a0"/>
+  <path d="m280 441 211-272 127 169-78-28-61 36-57-52-54 67-48-8Z" fill="#edf0e2"/>
+  <path d="M0 614 198 463l137 141 212-231 196 205 204-216 253 200v338H0Z" fill="url(#ridge)"/>
+  <path d="M0 714q190-123 369-13t317 3 514-24v220H0Z" fill="#294a3d"/>
+  <path d="M592 900q-88-151-26-253 51-87 6-164 122 67 97 173-21 89 93 244Z" fill="url(#path)"/>
+  <g fill="#1f4035"><path d="m85 675 34-86 34 86h-22v58h-24v-58Z"/><path d="m194 711 30-75 30 75h-19v50h-22v-50Z"/><path d="m1020 676 39-98 39 98h-24v67h-29v-67Z"/><path d="m1100 718 29-73 29 73h-18v48h-22v-48Z"/></g>
+</svg>
