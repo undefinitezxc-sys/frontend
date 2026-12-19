@@ -9,4 +9,4 @@
 - [lab-5](./lab-5-react-tasks) — список задач на React.
 - [lab-6](./lab-6-react-travel) — React-приложение с тремя страницами.
 
-Для Lab 5 и Lab 6 выполните `npm install`, затем `npm run dev`.
+Для Lab 5 и Lab 6: `npm install`, `npm run dev`.
