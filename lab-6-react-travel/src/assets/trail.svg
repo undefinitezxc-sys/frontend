@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 700" role="img" aria-label="Тропа через горный лес">
+  <defs><linearGradient id="trail-sky" x2="0" y2="1"><stop stop-color="#c7d8d1"/><stop offset="1" stop-color="#e9d8b8"/></linearGradient></defs>
+  <rect width="900" height="700" fill="url(#trail-sky)"/>
+  <path d="M0 430 198 177l117 145 166-213 179 239 99-118 141 183v287H0Z" fill="#81978b"/>
+  <path d="m315 322 166-213 112 149-71-23-55 30-49-42-47 60-33-7Z" fill="#edf0e5"/>
+  <path d="m0 492 170-129 158 128 153-160 168 153 128-131 123 115v232H0Z" fill="#426553"/>
+  <path d="M0 571q199-67 347 5t270 4 283-4v124H0Z" fill="#24473a"/>
+  <path d="M367 700q-28-91 31-150 49-51 21-116 90 55 44 123-33 48 48 143Z" fill="#d2b18a"/>
+  <g fill="#234639"><path d="m50 536 35-89 35 89H96v57H75v-57Z"/><path d="m144 566 26-67 26 67h-16v43h-20v-43Z"/><path d="m760 530 38-96 38 96h-24v67h-28v-67Z"/><path d="m828 569 29-73 29 73h-18v49h-22v-49Z"/></g>
+</svg>
