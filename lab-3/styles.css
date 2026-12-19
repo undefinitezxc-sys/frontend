@@ -1,0 +1,10 @@
+input.invalid { border: 2px solid red; }
+.slider { overflow: hidden; }
+.slides { display: flex; transition: transform 0.5s ease; }
+.slide { display: grid; min-height: 280px; flex: 0 0 calc(100% / var(--slide-count)); place-items: center; color: #fff; }
+.slide--forest { background: #315b4b; }
+.slide--water { background: #436f73; }
+.slide--mountain { background: #9a7358; }
+.slide--sunset { background: #414f67; }
+.slide__number { font: 700 clamp(5rem, 18vw, 12rem)/1 Arial, sans-serif; letter-spacing: -.08em; }
+@media (max-width: 520px) { .slide { min-height: 250px; padding: 22px; } }
