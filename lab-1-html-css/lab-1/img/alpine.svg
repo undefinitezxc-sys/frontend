@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-label="Сине-зелёные горы на рассвете">
+  <defs><linearGradient id="sky" x2="0" y2="1"><stop stop-color="#bacdc8"/><stop offset="1" stop-color="#eef0dc"/></linearGradient><linearGradient id="ridge" x2="0" y2="1"><stop stop-color="#526f68"/><stop offset="1" stop-color="#1f413b"/></linearGradient></defs>
+  <rect width="1200" height="900" fill="url(#sky)"/><circle cx="900" cy="190" r="74" fill="#f3dfb4" opacity=".88"/>
+  <path d="M0 510 210 220l120 170 185-285 245 325 164-205 276 278v397H0Z" fill="#849c91"/><path d="m342 390 173-285 147 196-68-30-80 26-57-39-53 66-36-9Z" fill="#e7e9d8"/>
+  <path d="m0 548 234-204 150 176 239-215 172 151 190-151 215 206v389H0Z" fill="url(#ridge)"/><path d="M0 622q220-77 414 34t394 12 392 31v201H0Z" fill="#2c594d"/><path d="M0 758q168-72 340-4t337 11 288 14 235 8v113H0Z" fill="#17372f"/>
+</svg>
