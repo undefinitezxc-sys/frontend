@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 700" role="img" aria-label="Высокие горы в вечернем свете">
+  <defs><linearGradient id="peaks-sky" x2="0" y2="1"><stop stop-color="#d4c4bb"/><stop offset=".55" stop-color="#e6bb98"/><stop offset="1" stop-color="#8a8f83"/></linearGradient></defs>
+  <rect width="900" height="700" fill="url(#peaks-sky)"/>
+  <circle cx="712" cy="177" r="53" fill="#f3d4a8" opacity=".84"/>
+  <path d="M0 490 152 322l114 101 171-275 171 226 117-142 175 190v278H0Z" fill="#9d9d8d"/>
+  <path d="m266 423 171-275 114 150-64-20-51 27-44-43-45 66-36-9Z" fill="#f0eee2"/>
+  <path d="M0 543 178 438l136 87 190-163 171 157 117-94 108 92v183H0Z" fill="#566c5d"/>
+  <path d="M0 601q168-59 331 8t300 0 269-4v95H0Z" fill="#304e40"/>
+  <g fill="#254336"><path d="m49 604 36-91 36 91H99v61H71v-61Z"/><path d="m741 582 44-111 44 111h-27v75h-34v-75Z"/><path d="m826 618 31-79 31 79h-19v56h-24v-56Z"/></g>
+</svg>
